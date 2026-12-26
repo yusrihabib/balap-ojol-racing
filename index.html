@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="mobile-web-app-capable" content="yes">
 <link rel="stylesheet" href="css/fonts.css">
 <link rel="stylesheet" href="css/style.css">
-
+<link rel="stylesheet" href="css/loading.css">
 </head>
 <body data-s="load">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -45,7 +45,39 @@
 <div id="putar"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="38" y="16" width="44" height="80" rx="8"/><path d="M52 24h16"/></svg><h2>Putar HP ke samping</h2><p>Game ini hanya dimainkan mendatar.</p><button class="sl go" id="ptr" type="button">LAYAR PENUH</button></div>
 <canvas id="c" aria-label="Balap Ojol Racing"></canvas>
 
-<section class="scr load" data-on="load"><p class="ln" id="ldN"></p><div class="bar"><i id="ldB"></i></div><p id="ldP"></p></section>
+<section class="scr load" data-on="load">
+  <div class="load-bg" aria-hidden="true">
+    <img src="assets/loading/kota.webp" alt="" class="active" fetchpriority="high">
+    <img src="assets/loading/pantai.webp" alt="" loading="lazy">
+    <img src="assets/loading/garasi.webp" alt="" loading="lazy">
+  </div>
+  <div class="load-scrim" aria-hidden="true"></div>
+  <div class="load-top">
+    <svg class="load-logo" viewBox="0 0 800 420" role="img" aria-label="Balap Ojol Racing">
+      <g id="lwg"><path fill="url(#gold)" stroke="#7a4a06" stroke-width="5" stroke-linejoin="round" d="M236 116 12 38q18 52 78 72l-60-6q18 40 82 50l-48 2q28 34 98 34h84z"/><path fill="none" stroke="#fff6c8" stroke-width="3" opacity=".7" d="M224 112 34 48M222 136 60 112M222 160 92 160"/></g><use href="#lwg" transform="matrix(-1 0 0 1 800 0)"/>
+      <g id="lfg"><path fill="#6b4a18" d="m94 214 7-2 26 90-7 2z"/><path fill="url(#chk)" stroke="#14181b" stroke-width="3" d="M98 216q32-22 60 0t56-6l12 58q-28 24-56 6t-56 4z"/></g><use href="#lfg" transform="matrix(-1 0 0 1 800 0)"/>
+      <path fill="url(#dk)" stroke="url(#gold)" stroke-width="13" d="M206 66Q400-22 594 66v170q-24 106-194 170-170-64-194-170z"/>
+      <g font-family="Kanit,sans-serif" font-weight="900" text-anchor="middle" stroke-linejoin="round" paint-order="stroke">
+        <g transform="translate(400 176) rotate(-3) skewX(-5)"><text font-size="158" textLength="470" lengthAdjust="spacingAndGlyphs" fill="#03401a" stroke="#03401a" stroke-width="36" y="6">BALAP</text><text font-size="158" textLength="470" lengthAdjust="spacingAndGlyphs" fill="url(#gold)" stroke="#fff0b0" stroke-width="6">BALAP</text></g>
+        <g transform="translate(400 300) rotate(-3) skewX(-5)"><text font-size="150" textLength="410" lengthAdjust="spacingAndGlyphs" fill="#03401a" stroke="#03401a" stroke-width="36" y="6">OJOL</text><text font-size="150" textLength="410" lengthAdjust="spacingAndGlyphs" fill="url(#grn)" stroke="#d9ffd6" stroke-width="6">OJOL</text></g>
+      </g>
+      <g transform="rotate(-3 400 350)"><path fill="#a86a0c" d="M206 330h50v58h-50l18-29zM594 330h50v58h50l-18-29z"/><path fill="url(#gold)" stroke="#7a4a06" stroke-width="4" d="M238 318h324v58H238z"/><text x="400" y="363" font-family="Kanit,sans-serif" font-weight="900" font-style="italic" font-size="46" letter-spacing="7" text-anchor="middle" fill="#0a4a20">RACING</text></g>
+    </svg>
+    <p class="ln" id="ldN"></p>
+  </div>
+  <div class="load-bottom">
+    <div class="load-bar-wrap">
+      <div class="load-bike" id="ldBike" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="44" height="30" fill="#48ff84"><use href="#i-ojol"/></svg>
+      </div>
+      <div class="bar"><i id="ldB"></i></div>
+    </div>
+    <div class="load-meta">
+      <p class="load-tip" id="ldTip"><strong>TIPS:</strong> Tekan Spasi saat menikung untuk drift dan isi turbo boost lebih cepat!</p>
+      <p id="ldP">MEMUAT... (0%)</p>
+    </div>
+  </div>
+</section>
 
 <section class="scr" data-on="menu" hidden>
 <svg class="logo" viewBox="0 0 800 420" role="img" aria-label="Balap Ojol Racing">
@@ -90,5 +122,6 @@
 <button id="bS" type="button"><svg class="rg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="53"/><circle id="bSr" pathLength="100" cx="60" cy="60" r="53"/></svg><span id="bSi"></span><b>SKILL</b><kbd>Q</kbd></button></section>
 
 <section class="scr hs" data-on="hasil" hidden><div class="pn"><h3 id="rH"></h3><div class="rp"><b id="rP"></b><div class="sts" id="rS"></div></div><dl><dt>Waktu</dt><dd id="rT"></dd><dt>Lap terbaik</dt><dd id="rL"></dd><dt>Koin</dt><dd id="rK"></dd></dl><p id="rN"></p><button class="sl go" id="rNext" type="button">LANJUT</button><button class="sl" id="rUlang" type="button">ULANGI</button></div><ol id="rB"></ol></section>
+<script src="js/loading.js" defer></script>
 <script src="js/game.js" defer></script>
 </body></html>
