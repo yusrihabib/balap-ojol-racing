@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><title>Balap Ojol Racing</title>
+<meta name="claude:search" content="Game balap motor ojol 3D di browser. Delapan pembalap adu cepat di sirkuit Pantai Bali, Kota Tua, Lereng Merapi, dan Sudirman malam, dengan kotak item, drift, dan skill sayap kilat. Pencahayaan sore keemasan, menu emas-hijau. Mirip game kart arcade.">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body data-s="load">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".45" stop-color="#ffc928"/><stop offset=".52" stop-color="#f09a0c"/><stop offset="1" stop-color="#ffd75a"/></linearGradient>
+<linearGradient id="grn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4ffc0"/><stop offset=".45" stop-color="#3ddc62"/><stop offset=".53" stop-color="#0fa23c"/><stop offset="1" stop-color="#52e87a"/></linearGradient>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c7a35"/><stop offset="1" stop-color="#033a18"/></linearGradient>
+<pattern id="chk" width="14" height="14" patternUnits="userSpaceOnUse"><path fill="#fff" d="M0 0h14v14H0z"/><path fill="#14181b" d="M0 0h7v7H0zM7 7h7v7H7z"/></pattern>
+<symbol id="i-gear" viewBox="0 0 64 64"><path fill-rule="evenodd" d="m27 4-2 8-6 3-8-4-7 9 5 7v7l-6 5 5 10 9-2 5 4 1 9h12l2-8 6-3 8 4 7-10-6-6v-7l6-5-4-10-9 2-6-4-1-9zm5 18a10 10 0 1 1 0 20 10 10 0 0 1 0-20"/></symbol>
+<symbol id="i-snd" viewBox="0 0 64 64"><path d="M6 24v16h11l15 13V11L17 24z"/><path fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M40 23q8 9 0 18M48 15q15 17 0 34"/></symbol>
+<symbol id="i-garage" viewBox="0 0 64 64"><path d="M32 6 4 22v36h9V29h38v29h9V22z"/><path d="M18 34h28v5H18zM18 42h28v5H18zM18 50h28v5H18z"/></symbol>
+<symbol id="i-rank" viewBox="0 0 64 64"><path d="M24 30h16v28H24zM5 42h16v16H5zM43 36h16v22H43zM32 5l3.500 7.500 8 1-6 5.500 1.500 8-7-4-7 4 1.500-8-6-5.500 8-1z"/></symbol>
+<symbol id="i-back" viewBox="0 0 64 64"><path d="M26 8v12h12c13 0 20 8 20 18s-7 18-20 18H18V46h20c6 0 9-3 9-8s-3-8-9-8H26v12L6 25z"/></symbol>
+<symbol id="i-swap" viewBox="0 0 64 64"><path d="M46 6v9H22C11 15 6 22 6 32h9c0-5 2-8 7-8h24v9l14-13zM18 58v-9h24c11 0 16-7 16-17h-9c0 5-2 8-7 8H18v-9L4 44z"/></symbol>
+<symbol id="i-flag" viewBox="0 0 64 64"><path d="M8 6h5v52H8z"/><path fill="url(#chk)" stroke="currentColor" stroke-width="2" d="M14 9q12-6 22 0t22 0v28q-12 6-22 0t-22 0z"/></symbol>
+<symbol id="i-play" viewBox="0 0 64 64"><path d="M14 9q0-5 5-3l36 22q5 4 0 8L19 58q-5 2-5-3z"/></symbol>
+<symbol id="i-star" viewBox="0 0 64 64"><path d="m32 4 8.500 18 19.500 2.500-14.500 13.500L49.500 58 32 48 14.500 58l4-20L4 24.500 23.500 22z"/></symbol>
+<symbol id="i-helm" viewBox="0 0 64 64"><path d="M6 36C6 18 18 8 34 8c15 0 24 9 25 24l1 6-20-1c-5 0-7 3-7 8l2 11H14C8 52 6 44 6 36"/><path opacity=".45" d="M59 32 38 30c-7 0-11 5-9 11h31z"/></symbol>
+<symbol id="i-speed" viewBox="0 0 64 64"><path fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M13 52a26 26 0 1 1 38 0"/><path d="m30 38 17-19-11 22a5 5 0 1 1-6-3"/></symbol>
+<symbol id="i-steer" viewBox="0 0 64 64"><path fill-rule="evenodd" d="M32 5a27 27 0 1 1 0 54 27 27 0 0 1 0-54m0 7c-9 0-16 5-19 13l13 1q6-3 12 0l13-1c-3-8-10-13-19-13M12 33c1 9 7 16 16 18l-3-14zm40 0-13 4-3 14c9-2 15-9 16-18"/></symbol>
+<symbol id="i-scooter" viewBox="0 0 64 64"><path d="M40 10h9v5h-4l5 20a11 11 0 1 1-8 2l-2-6-7 13H24a9 9 0 1 1-17-3c0-8 6-13 13-13h-6v-5h17v7l-3 5h4l8-15zM50 41a4.500 4.500 0 1 0 0 9 4.500 4.500 0 0 0 0-9M15 41a4 4 0 1 0 .1 8 4 4 0 0 0-.1-8"/></symbol>
+<symbol id="i-ojol" viewBox="0 0 64 64"><path d="M4 18h17v15H4zM30 6a6 6 0 1 1-.1 12A6 6 0 0 1 30 6m-5 13h10l5 8 7 2v4l-10-2-4-5v8l7 2v5H25z"/><path d="M44 22h7v4h-3l4 14a9 9 0 1 1-7 1l-2-5-5 9H22a8 8 0 1 1-15-3c1-5 5-7 10-7h21l4-3zM52 44a4 4 0 1 0 .1 8 4 4 0 0 0-.1-8M15 44a4 4 0 1 0 .1 8 4 4 0 0 0-.1-8"/></symbol>
+<symbol id="i-drift" viewBox="0 0 64 64"><path fill-rule="evenodd" d="M25 5h26q5 0 4 5l-5 26H24zm5 6v5h5v-5zm11 0v5h5v-5zm-6 7v5h5v-5zm-7 7v5h5v-5zm11 0v5h5v-5zM22 40h27l-2 9q-2 8-9 8H12q-6 0-3-5 11-3 13-12"/></symbol>
+<symbol id="i-sk-sayap" viewBox="0 0 64 64"><path d="M4 8c12 2 22 6 29 15l3 9c-6 1-10-1-13-4 1 3 0 4-2 5C10 28 5 19 4 8"/><path d="M42 16h9v5h-4l5 17a9 9 0 1 1-7 2l-2-7-7 14H26a8 8 0 1 1-15-3c1-6 6-9 12-9h13zM52 42a4 4 0 1 0 .1 8 4 4 0 0 0-.1-8M19 43a4 4 0 1 0 .1 8 4 4 0 0 0-.1-8"/></symbol>
+<symbol id="i-sk-paket" viewBox="0 0 64 64"><path d="m32 6 24 11-24 11L8 17zM6 21l24 11v27L6 48zm52 0L34 32v27l24-11z"/></symbol>
+<symbol id="i-sk-badai" viewBox="0 0 64 64"><path d="M4 26h11l19-14v40L15 38H4z"/><path fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M42 22q8 10 0 20M50 14q15 18 0 36"/></symbol>
+<symbol id="i-sk-petir" viewBox="0 0 64 64"><path d="M37 3 12 36h16l-6 25 28-36H33z"/></symbol>
+<symbol id="i-sk-kelapa" viewBox="0 0 64 64"><path d="M20 26c10 0 16 6 16 14S30 54 20 54 4 48 4 40s6-14 16-14m-4 8a2.500 2.500 0 1 0 .1 5 2.500 2.500 0 0 0-.1-5m8 0a2.500 2.500 0 1 0 .1 5 2.500 2.500 0 0 0-.1-5m-4 7a2.500 2.500 0 1 0 .1 5 2.500 2.500 0 0 0-.1-5M47 34c8 0 13 5 13 11s-5 11-13 11c-3 0-5-1-7-2 3-4 4-9 3-14-.5-3-1-4-2-5 2-1 4-1 6-1"/><path fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" d="M14 6v11M27 9v9M40 6v16M53 10v14"/></symbol>
+<symbol id="i-sk-macet" viewBox="0 0 64 64"><path d="m32 5 5 12H27zM24.500 23h15l4 10h-23zM18 39h28l4 9H14zM6 52h52v7H6z"/></symbol>
+<symbol id="i-sk-asap" viewBox="0 0 64 64"><path d="M4 44h16l6-6v20l-6-4H4z"/><path d="M38 52a9 9 0 0 1-8-9 9 9 0 0 1 7-9 11 11 0 0 1 9-17 11 11 0 0 1 10 6 9 9 0 0 1 5 15 8 8 0 0 1-6 14z"/><path d="M22 28a6 6 0 1 1 .1-12 6 6 0 0 1-.1 12M31 14a4 4 0 1 1 .1-8 4 4 0 0 1-.1 8"/></symbol>
+<symbol id="i-sk-magnet" viewBox="0 0 64 64"><path d="M8 30a24 24 0 0 1 48 0v10H42V30a10 10 0 0 0-20 0v10H8zM8 45h14v12H8zM42 45h14v12H42z"/></symbol>
+<symbol id="i-it-sandal" viewBox="0 0 64 64"><path fill="#1f7fe0" d="M22 4c12 0 18 9 17 20-1 9-4 12-3 20 1 9-3 17-11 17S13 54 13 45c0-8-6-12-7-22C5 11 11 4 22 4"/><path fill="#f7f7f2" d="M22 9c9 0 13 7 12 15-1 8-4 12-3 20 1 7-2 12-6 12s-7-5-7-11c0-9-6-12-7-22-1-8 3-14 11-14"/><path fill="none" stroke="#1f7fe0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="m12 30 10-13 11 13"/><path fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" d="M47 12h11M46 26h14M44 40h12"/></symbol>
+<symbol id="i-it-petasan" viewBox="0 0 64 64"><path fill="#e0241f" d="M14 24h12v34H14zM26 24h12v34H26zM38 24h12v34H38z"/><path fill="#ffcf3a" d="M12 28h40v6H12zM12 48h40v6H12z"/><path fill="none" stroke="#c9b48a" stroke-width="4" stroke-linecap="round" d="M32 24c0-8 4-12 10-12"/><path fill="#ffe14a" d="m48 2 2 6 6-2-3 6 6 3-6 2 1 6-5-4-5 4 1-6-6-2 6-3-2-6 5 2z"/></symbol>
+<symbol id="i-it-roket" viewBox="0 0 64 64"><path fill="#ff8a1c" d="M17 40 5 59l20-11z"/><path fill="#ffe14a" d="M19 43 11 53l12-7z"/><path fill="#e2352b" d="M15 30 5 40l14 1zM34 49 24 59l-1-14z"/><path fill="#eef3f7" d="M58 6C38 6 22 18 14 38l12 12C46 42 58 26 58 6"/><path fill="#e2352b" d="M58 6q-10 0-18 4l14 14q4-8 4-18"/><circle cx="38" cy="26" r="6" fill="#39a8e8" stroke="#33424d" stroke-width="3"/></symbol>
+<symbol id="i-it-kelapa" viewBox="0 0 64 64"><path fill="#7fae2e" d="M32 12c16 0 25 10 25 23S46 58 32 58 7 48 7 35s9-23 25-23"/><path fill="#a9d14e" d="M20 20c-6 5-8 13-6 19 2-8 6-14 13-19z"/><path fill="#7a5a26" d="M22 13q10-9 20 0l-10 6zM30 3h5v10h-5z"/></symbol>
+<symbol id="i-it-perisai" viewBox="0 0 64 64"><path fill="#2a9fe8" stroke="#d8f2ff" stroke-width="4" d="M32 6q12 8 23 8 0 32-23 44Q9 46 9 14q11 0 23-8"/><path fill="#bfe9ff" d="M32 14v36Q18 41 17 21q8-1 15-7"/></symbol>
+<symbol id="i-it-klakson" viewBox="0 0 64 64"><path fill="#ffc928" d="M4 26h11l19-14v40L15 38H4z"/><path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M42 22q8 10 0 20M50 14q15 18 0 36"/></symbol>
+</defs></svg>
+<div id="putar"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="38" y="16" width="44" height="80" rx="8"/><path d="M52 24h16"/></svg><h2>Putar HP ke samping</h2><p>Game ini hanya dimainkan mendatar.</p><button class="sl go" id="ptr" type="button">LAYAR PENUH</button></div>
+<canvas id="c" aria-label="Balap Ojol Racing"></canvas>
+
+<section class="scr load" data-on="load"><p class="ln" id="ldN"></p><div class="bar"><i id="ldB"></i></div><p id="ldP"></p></section>
+
+<section class="scr" data-on="menu" hidden>
+<svg class="logo" viewBox="0 0 800 420" role="img" aria-label="Balap Ojol Racing">
+<g id="wg"><path fill="url(#gold)" stroke="#7a4a06" stroke-width="5" stroke-linejoin="round" d="M236 116 12 38q18 52 78 72l-60-6q18 40 82 50l-48 2q28 34 98 34h84z"/><path fill="none" stroke="#fff6c8" stroke-width="3" opacity=".7" d="M224 112 34 48M222 136 60 112M222 160 92 160"/></g><use href="#wg" transform="matrix(-1 0 0 1 800 0)"/>
+<g id="fg"><path fill="#6b4a18" d="m94 214 7-2 26 90-7 2z"/><path fill="url(#chk)" stroke="#14181b" stroke-width="3" d="M98 216q32-22 60 0t56-6l12 58q-28 24-56 6t-56 4z"/></g><use href="#fg" transform="matrix(-1 0 0 1 800 0)"/>
+<path fill="url(#dk)" stroke="url(#gold)" stroke-width="13" d="M206 66Q400-22 594 66v170q-24 106-194 170-170-64-194-170z"/>
+<g font-family="Kanit,sans-serif" font-weight="900" text-anchor="middle" stroke-linejoin="round" paint-order="stroke">
+<g transform="translate(400 176) rotate(-3) skewX(-5)"><text font-size="158" textLength="470" lengthAdjust="spacingAndGlyphs" fill="#03401a" stroke="#03401a" stroke-width="36" y="6">BALAP</text><text font-size="158" textLength="470" lengthAdjust="spacingAndGlyphs" fill="url(#gold)" stroke="#fff0b0" stroke-width="6">BALAP</text></g>
+<g transform="translate(400 300) rotate(-3) skewX(-5)"><text font-size="150" textLength="410" lengthAdjust="spacingAndGlyphs" fill="#03401a" stroke="#03401a" stroke-width="36" y="6">OJOL</text><text font-size="150" textLength="410" lengthAdjust="spacingAndGlyphs" fill="url(#grn)" stroke="#d9ffd6" stroke-width="6">OJOL</text></g></g>
+<g transform="rotate(-3 400 350)"><path fill="#a86a0c" d="M206 330h50v58h-50l18-29zM594 330h-50v58h50l-18-29z"/><path fill="url(#gold)" stroke="#7a4a06" stroke-width="4" d="M238 318h324v58H238z"/><text x="400" y="363" font-family="Kanit,sans-serif" font-weight="900" font-style="italic" font-size="46" letter-spacing="7" text-anchor="middle" fill="#0a4a20">RACING</text></g></svg>
+<div class="tr"><button class="sq" id="mSet" data-i="gear" type="button" aria-label="Pengaturan"></button><button class="sq" id="mSnd" data-i="snd" type="button" aria-label="Suara"></button></div>
+<button id="mulai" data-i="play" type="button">MULAI</button>
+<div class="brr"><button class="wd" id="mGar" data-i="garage" type="button">GARASI</button><button class="wd" id="mPer" data-i="rank" type="button">PERINGKAT</button></div></section>
+
+<section class="scr" data-on="lobby" hidden>
+<div class="hd"><button id="lBack" data-i="back" type="button" aria-label="Kembali"></button><h2>LOBI BALAP</h2></div><div class="wal"><span class="coin"></span><b id="koin"></b></div>
+<div class="pn kiri"><h3>MOTOR &amp; DRIVER</h3><div class="in"><h4 id="bNama"></h4><div class="stt" data-i="speed"><span>Kecepatan</span><div class="seg" id="st0"></div></div><div class="stt" data-i="speed"><span>Akselerasi</span><div class="seg" id="st1"></div></div><div class="stt" data-i="steer"><span>Kendali</span><div class="seg" id="st2"></div></div></div></div>
+<div class="pn kanan"><h3>SKILL &amp; LINTASAN</h3><div class="in sk"><div class="ring" id="skIc"></div><div><h4 id="skNama"></h4><p id="skDesc"></p><button class="bt green" id="skPilih" type="button">Ganti skill</button></div></div>
+<div class="in tk"><div id="tkPic"></div><div><h4 id="tkNama"></h4><p id="tkInfo"></p><div class="sts" id="tkStar"></div></div><div class="ar"><button id="tkL" type="button" aria-label="Lintasan sebelumnya">‹</button><button id="tkR" type="button" aria-label="Lintasan berikutnya">›</button></div><p id="tkLock"></p></div></div>
+<div class="ft"><button class="sl" id="lMotor" data-i="swap" type="button">GANTI MOTOR</button><button class="sl go" id="lGo" data-i="flag" type="button">MULAI BALAP!</button><button class="sl" id="lGar" data-i="garage" type="button">GARASI</button></div></section>
+
+<section class="scr mod" data-on="garasi" hidden><div class="pn big"><h3>GARASI <span class="kn"><span class="coin"></span><b id="gKoin"></b></span></h3><div id="garL"></div><div class="ct"><span>Warna motor</span><div id="cat"></div></div><button class="sl tutup" type="button">KEMBALI</button></div></section>
+<section class="scr mod" data-on="skill" hidden><div class="pn big"><h3>PILIH SKILL</h3><div id="skL"></div><button class="sl tutup" type="button">KEMBALI</button></div></section>
+<section class="scr mod" data-on="peringkat" hidden><div class="pn big"><h3>PERINGKAT WAKTU</h3><div id="perL"></div><button class="sl tutup" type="button">KEMBALI</button></div></section>
+<section class="scr mod" data-on="atur" hidden><div class="pn big"><h3>PENGATURAN</h3><div class="rw"><span>Kualitas gambar</span><div id="qL"></div></div><label class="rw"><span>Suara</span><input id="sVol" type="range" min="0" max="1" step=".05"></label><label class="rw"><span>Musik</span><input id="sMus" type="range" min="0" max="1" step=".05"></label>
+<p>Panah atau WASD untuk jalan, Spasi drift dan rem, E pakai item, Q skill, C ganti kamera, Esc jeda. Gamepad juga bisa.</p><p>Model 3D: <a href="https://github.com/PandhuWibowo/asia-3d-assets">Asia 3D Assets</a> oleh PandhuWibowo (CC BY 4.0), diringankan dan diwarnai ulang. Karakter: Microsoft Rocketbox (MIT). Gerak: mocap.cs.cmu.edu. Tekstur: Poly Haven.</p><button class="sl tutup" type="button">KEMBALI</button></div></section>
+<section class="scr mod" data-on="pause" hidden><div class="pn"><h3>JEDA</h3><button class="sl go" id="pLanjut" type="button">LANJUT</button><button class="sl" id="pUlang" type="button">ULANGI</button><button class="sl" id="pSet" type="button">PENGATURAN</button><button class="sl" id="pKeluar" type="button">KE LOBI</button></div></section>
+
+<section class="scr" data-on="fly" hidden><div class="fl"><h2 id="flN"></h2><p id="flI"></p></div></section>
+<section class="scr" data-on="film" hidden></section>
+
+<section class="scr" id="hud" data-on="hud" hidden>
+<div class="pos"><svg class="ic" viewBox="0 0 64 64"><use href="#i-helm"/></svg><b id="hPos"></b><span>/ 8</span></div><div class="lap">LAP <b id="hLap"></b></div><div class="wkt" id="hT"></div>
+<div class="prg"><div id="progF"></div><div id="lapMk"></div><div id="lawan"></div><svg class="ic" id="prog" viewBox="0 0 64 64"><use href="#i-ojol"/></svg><svg class="ic fin" viewBox="0 0 64 64"><use href="#i-flag"/></svg></div>
+<svg class="map" viewBox="0 0 100 100"><path id="mpA"/><path id="mpB"/><g id="mpD"></g></svg>
+<div class="gau"><svg viewBox="0 0 200 200"><circle class="bg" cx="100" cy="100" r="92"/><path class="tr0" pathLength="100" d="M36 164A90 90 0 1 1 164 164"/><path class="rd" pathLength="100" d="M36 164A90 90 0 1 1 164 164"/><path id="gArc" pathLength="100" d="M36 164A90 90 0 1 1 164 164"/><g id="ticks"></g><path id="gNd" d="M97 30h6l-1 26h-4z"/><path class="tr0 b" pathLength="100" d="M18 176A110 110 0 0 1 8 42"/><path id="gBo" pathLength="100" d="M18 176A110 110 0 0 1 8 42"/></svg><b id="spd">0</b><span>km/j</span></div>
+<div id="kabut"></div><div id="tags"></div><div id="kabar"></div><div id="awas" hidden><span id="awI"></span><div><b id="awN"></b><span id="awX"></span><i><i id="awB"></i></i></div></div><div id="pops"></div><div id="cd"></div>
+<button id="hP" type="button" aria-label="Jeda">II</button>
+<button class="rb arr" id="bL" type="button" aria-label="Kiri"><svg viewBox="0 0 64 64"><path d="M42 8 18 32l24 24"/></svg></button><button class="rb arr" id="bR" type="button" aria-label="Kanan"><svg viewBox="0 0 64 64"><path d="m22 8 24 24-24 24"/></svg></button>
+<button id="bI" type="button" aria-label="Pakai item"><span id="bIi"></span><b id="bIn"></b><kbd>E</kbd></button>
+<button class="rb" id="bD" type="button" data-i="drift"><b>DRIFT / REM</b><kbd>Spasi</kbd></button>
+<button id="bS" type="button"><svg class="rg" viewBox="0 0 120 120"><circle cx="60" cy="60" r="53"/><circle id="bSr" pathLength="100" cx="60" cy="60" r="53"/></svg><span id="bSi"></span><b>SKILL</b><kbd>Q</kbd></button></section>
+
+<section class="scr hs" data-on="hasil" hidden><div class="pn"><h3 id="rH"></h3><div class="rp"><b id="rP"></b><div class="sts" id="rS"></div></div><dl><dt>Waktu</dt><dd id="rT"></dd><dt>Lap terbaik</dt><dd id="rL"></dd><dt>Koin</dt><dd id="rK"></dd></dl><p id="rN"></p><button class="sl go" id="rNext" type="button">LANJUT</button><button class="sl" id="rUlang" type="button">ULANGI</button></div><ol id="rB"></ol></section>
+<script src="js/game.js" defer></script>
+</body></html>
